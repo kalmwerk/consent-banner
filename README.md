@@ -223,6 +223,27 @@ Current Chrome, Edge, Firefox and Safari (Chrome/Edge 88+, Firefox 78+, Safari 1
 
 The package uses the same cookie, markup, data attributes, `dataLayer` events and `window.PrivacyPill` API as PrivacyPill's hosted script, so you can swap one script tag for the other without touching your pages. If both are on a page, the first one to load runs and the other stays out of the way.
 
+## Related tools and guides
+
+These pages are on PrivacyPill's website, which is our own: Kalmwerk makes this package and PrivacyPill. The banner doesn't need any of them and never contacts the site. Both checks are free and need no account.
+
+Check a page after installing the banner:
+
+- [Free pre-consent scan](https://privacy-pill-consent-studio.lovable.app/scanner) reads a page's HTML and lists the cookies and trackers it loads before the visitor answers the banner. Tags you switched to `type="text/plain"` count as held back.
+- [Consent Mode v2 checker](https://privacy-pill-consent-studio.lovable.app/tools/consent-mode-v2-checker) checks that a consent default comes before gtag or Google Tag Manager, that all four signals start as denied, and which tags fire before consent.
+
+Rules where your visitors are (the "Local rules" point above):
+
+- United Kingdom: [PECR cookie consent in 2026](https://privacy-pill-consent-studio.lovable.app/guides/pecr-cookie-consent), regulation 6 after the Data (Use and Access) Act changes.
+- Germany, in German: [Cookie-Hinweis nach TDDDG & DSGVO](https://privacy-pill-consent-studio.lovable.app/de/cookie-banner-tdddg), when § 25 TDDDG requires consent and what the notice has to say.
+- France, in French: [Bandeau cookies CNIL](https://privacy-pill-consent-studio.lovable.app/fr/bandeau-cookies-cnil), the CNIL's rules on refusing as easily as accepting, "Continuer sans accepter" and the close X.
+- Italy, in Italian: [Cookie law Italia](https://privacy-pill-consent-studio.lovable.app/it/legge-cookie-italia), the Garante's guidelines rule by rule, including the X that closes the banner without consent.
+
+Multilingual WordPress sites and comparisons:
+
+- [Complianz with Polylang or WPML](https://privacy-pill-consent-studio.lovable.app/guides/complianz-polylang-wpml-multilingual-cookie-banner): translating a WordPress cookie banner and cookie policy per language.
+- Cookiebot alternatives in [Spanish](https://privacy-pill-consent-studio.lovable.app/es/alternativa-cookiebot) and [Dutch](https://privacy-pill-consent-studio.lovable.app/nl/alternatief-cookiebot): Cookiebot's prices next to six free and cheaper tools, with sources and check dates. The pages also compare Cookiebot with PrivacyPill, so read that part as our side of the comparison.
+
 ## Development
 
 ```sh
